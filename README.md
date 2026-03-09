@@ -1,24 +1,71 @@
-# Hi 👋, I'm Ibrahim Elsayed
+<h1 align="center">Hi 👋, I'm Ibrahim Elsayed</h1>
+<h3 align="center">Embedded Software Engineer | DevOps & Cloud Enthusiast</h3>
 
-### DevOps Engineer
+---
 
-- 📫 How to reach me **ibrahim.elsayed.mostafa275@gmail.com**
+## 💫 About Me
+- 🌱 I’m currently learning **DevOps, Cloud Infrastructure, and System Administration**
+- 🐳 Working with **Docker and AWS fundamentals**
+- ☁️ Exploring **Kubernetes, CI/CD pipelines, and scalable backend systems**
+- 🧠 I enjoy **problem solving and data structures**
+- 📫 How to reach me: **ibrahim.elsayed.mostafa275@gmail.com**
 
-- 📄 Know about my experiences **[https://drive.google.com/file/d/1_DNEd83PnFicNIu8W4umPDzyOss1Zp0r/view?usp=sharing](https://drive.google.com/file/d/1_DNEd83PnFicNIu8W4umPDzyOss1Zp0r/view?usp=sharing)**
+📄 **Resume:**  
+https://drive.google.com/file/d/1_DNEd83PnFicNIu8W4umPDzyOss1Zp0r/view?usp=sharing
 
-<h3 align="left">Connect with me:</h3>
+---
+
+## 🌐 Connect with Me
 <p align="left">
-<a href="https://github.com/Ibrahim-Elsayed-27" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="Ibrahim-Elsayed-27" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/ibrahim-elsayed27" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ibrahim-elsayed27" height="30" width="40" /></a>
-<a href="https://leetcode.com/IbrahimElsayed275" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="IbrahimElsayed275" height="30" width="40" /></a>
+<a href="https://github.com/Ibrahim-Elsayed-27"><img src="https://skillicons.dev/icons?i=github" width="40"/></a>
+<a href="https://linkedin.com/in/ibrahim-elsayed27"><img src="https://skillicons.dev/icons?i=linkedin" width="40"/></a>
+<a href="https://leetcode.com/IbrahimElsayed275"><img src="https://cdn.simpleicons.org/leetcode/FFA116" width="40"/></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/aws" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=aws" alt="aws" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/bash" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=bash" alt="bash" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/c" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=c" alt="c" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/cplusplus" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=cpp" alt="cplusplus" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/css3" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=css" alt="css3" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/django" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=django" alt="django" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/docker" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=docker" alt="docker" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/express" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=express" alt="express" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/flask" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=flask" alt="flask" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/git" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=git" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/html5" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=html" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/javascript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/linux" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=linux" alt="linux" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mongodb" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mongodb" alt="mongodb" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mysql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/nodejs" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=nodejs" alt="nodejs" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postgresql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postgres" alt="postgresql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a></p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=Ibrahim-Elsayed-27&show_icons=true&locale=en&layout=compact" alt="Ibrahim-Elsayed-27" /></p>
+# 💻 Tech Stack
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=Ibrahim-Elsayed-27&show_icons=true&locale=en" alt="Ibrahim-Elsayed-27" /></p>
+### Languages
+![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript)
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Ibrahim-Elsayed-27&" alt="Ibrahim-Elsayed-27" /></p>
+### Backend & Frameworks
+![Django](https://img.shields.io/badge/Django-%23092E20.svg?style=for-the-badge&logo=django)
+![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js)
 
+### DevOps & Cloud
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
+
+### Web
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3)
+
+### Databases
+![Postgres](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql)
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb)
+
+### Tools
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux)
+![Bash](https://img.shields.io/badge/Bash-%23121011.svg?style=for-the-badge&logo=gnu-bash)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
+![Nginx](https://img.shields.io/badge/Nginx-%23009639.svg?style=for-the-badge&logo=nginx)
+![Apache](https://img.shields.io/badge/Apache-%23D42029.svg?style=for-the-badge&logo=apache)
+
+---
+
+# 📊 GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=Ibrahim-Elsayed-27&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
+
+![](https://github-readme-streak-stats.herokuapp.com/?user=Ibrahim-Elsayed-27&theme=dark&hide_border=false)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Ibrahim-Elsayed-27&theme=dark&hide_border=false&layout=compact)
+
+---
+
+![](https://visitcount.itsvg.in/api?id=Ibrahim-Elsayed-27&icon=0&color=0)
